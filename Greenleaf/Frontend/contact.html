@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Page Title</title>
+    <link rel='stylesheet' href='home.css'>
+</head>
+<body>
+     <header class="navbar">
+
+        <!-- Logo -->
+        <div class="logo">
+            <span>🌿</span> GreenLeaf
+        </div>
+
+        <!-- Navigation Links -->
+        <nav class="nav-links">
+            <a href="#" class="active">Home</a>
+            <a href="about.html">About</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="care.html">Plant Care</a>
+            <a href="faq.html">FAQ</a>
+            <a href="service.html">Our Service</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <!-- Navbar Icons -->
+        <div class="nav-actions">
+            <a href="cart.html"><button aria-label="Shopping Cart">🛒</button></a>
+            <a href="login.html"><button class="account-btn">Account</button></a>
+        </div>
+
+     
+     </header>
+
+    
+<section class="contact-section" id="contact">
+    <div class="contact-heading">
+        <span>CONTACT US</span>
+        <h1>Get In Touch With Us</h1>
+        <p>We'd love to hear from you. Let's make your world greener!</p>
+    </div>
+
+    <div class="contact-container">
+
+        <!-- LEFT SIDE -->
+        <div class="contact-info">
+
+            <h2>Let's Connect</h2>
+            <p class="info-text">
+                Have questions about plants, gardening or orders?
+                Our team is always ready to help you.
+            </p>
+
+            <div class="info-box">
+                <div class="info-icon">📍</div>
+                <div>
+                    <h3>Our Location</h3>
+                    <p>Your Nursery Address, India</p>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <div class="info-icon">📞</div>
+                <div>
+                    <h3>Call Us</h3>
+                    <p>+91 XXXXX XXXXX</p>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <div class="info-icon">✉️</div>
+                <div>
+                    <h3>Email Us</h3>
+                    <p>info@greenleaf.com</p>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <div class="info-icon">🕒</div>
+                <div>
+                    <h3>Opening Hours</h3>
+                    <p>Monday - Saturday: 9 AM - 7 PM</p>
+                </div>
+            </div>
+
+            <div class="social-links">
+                <h3>Follow Us</h3>
+                <a href="https://www.instagram.com/pratik__905/">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">WhatsApp</a>
+            </div>
+
+        </div>
+
+        <!-- RIGHT SIDE FORM -->
+        <div class="contact-form">
+
+            <h2>Send Us a Message</h2>
+            <p>Fill out the form and we'll get back to you.</p>
+
+            <form id="contactForm">
+
+                <label>Full Name</label>
+                <input type="text" name="name"
+                       placeholder="Enter your name" required>
+
+                <label>Email Address</label>
+                <input type="email" name="email"
+                       placeholder="Enter your email" required>
+
+                <label>Phone Number</label>
+                <input type="tel" name="phone"
+                       placeholder="Enter your phone number" required>
+
+                <label>Subject</label>
+                <select name="subject" required>
+                    <option value="">Select Subject</option>
+                    <option>Plant Purchase</option>
+                    <option>Plant Care Guidance</option>
+                    <option>Bulk Plant Order</option>
+                    <option>Order Related Query</option>
+                    <option>Other</option>
+                </select>
+
+                <label>Your Message</label>
+                <textarea name="message"
+                          placeholder="Write your message..."
+                          rows="5" required></textarea>
+
+                <button type="submit">
+                    Send Message →
+                </button>
+
+                <p id="formMessage"></p>
+
+            </form>
+        </div>
+
+    </div>
+
+    <!-- MAP -->
+    <div class="map-section">
+        <h2>Find Our Location</h2>
+        <iframe
+            src="https://www.google.com/maps?q=India&output=embed"
+            width="100%"
+            height="300"
+            style="border:0;"
+            loading="lazy">
+        </iframe>
+    </div>
+
+</section>
+
+
+
+
+</body>
+</html>
